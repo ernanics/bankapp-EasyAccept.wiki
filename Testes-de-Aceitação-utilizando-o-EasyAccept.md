@@ -23,6 +23,8 @@
 
 
 **Passo 3 - Execução de Testes**
+* Dentro de **src/test/java** procure o package **br.ufsc.bank.easyaccept**, clique com o botão direito sobre o arquivo **EasyAcceptATMTestRunner.java** e selecione a opção  **Run As**->**Java Application**, faça o mesmo para o arquivo **EasyAcceptLoanTestRunner.java**
 
-**Passo 4 - Criação das Fixtures**
+**Passo 4 - Codificação do glue code**
+* Ao executar os testes você deve ter observado que retornou erro, isto porque, o glue code não foi implementado. No **EasyAccept** o glue code é chamado de Façade. Então, implemente as classes **ATMFacade** e **LoanFacade** que estão no pacote **br.ufsc.bank.easyaccept.facade**.
 
