@@ -28,3 +28,4 @@
 **Passo 3 - Codificação do glue code**
 * Ao executar os testes você deve ter observado que retornou erro, isto porque, o glue code não foi implementado. No **EasyAccept** o glue code é chamado de Façade. Então, implemente as classes **ATMFacade** e **LoanFacade** que estão no pacote **br.ufsc.bank.easyaccept.facade**.
 
+Mais informações em: http://easyaccept.sourceforge.net
